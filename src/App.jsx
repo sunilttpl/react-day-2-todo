@@ -64,14 +64,16 @@ function App() {
 
       <TodoForm onAddTodo={addTodo} />
 
-      <div>
-        <button onClick={() => setFilter("all")}>All</button>
-        <button onClick={() => setFilter("active")}>Active</button>
-        <button onClick={() => setFilter("completed")}>Completed</button>
-         {completedCount > 0 && (
-  <button onClick={clearCompleted}>Clear Completed</button>
-)}
-      </div>
+<div>
+  <button onClick={() => setFilter("all")}>All</button>
+  <button onClick={() => setFilter("active")}>Active</button>
+  <button onClick={() => setFilter("completed")}>Completed</button>
+
+  {completedCount > 0 && (
+    <button onClick={clearCompleted}>Clear Completed</button>
+  )}
+</div>
+ 
 
       <TodoList
         todos={filteredTodos}
